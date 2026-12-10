@@ -15,7 +15,8 @@ public class CorsConfig {
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
                         .allowedOrigins(
-                                "casasecases.com.br"
+                                "casasecases.com.br/serra",
+                                "casasecases.com.br/ilha"
                         )
                         .allowedMethods("*")
                         .allowedHeaders("*")
